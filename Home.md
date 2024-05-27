@@ -2,7 +2,7 @@ Welcome to the StoneBox wiki!
  
 
 # 01 소개
- - **Raspberry Pi 5를 이용한 Computer-Vision-Suite 개발**
+ ##  **Raspberry Pi 5를 이용한 Computer-Vision-Suite 개발**
 
 
 # 02 기능
